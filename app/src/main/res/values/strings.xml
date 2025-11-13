@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">PokéDigimonEncyclopedia</string>
+    <string name="title_encyclopedia">%1$s Encyclopedia</string>
+    <string name="action_retry">重試</string>
+    <string name="action_refresh">重新整理</string>
+    <string name="content_description_back">返回</string>
+    <string name="detail_section_types">Types</string>
+    <string name="detail_section_attributes">Attributes</string>
+    <string name="detail_section_key_facts">Key Facts</string>
+    <string name="detail_empty_title">暫無資料</string>
+    <string name="detail_empty_message">請檢查網路連線後再試一次。</string>
+    <string name="detail_empty_button">重新整理</string>
+    <string name="list_search_label">跳轉至指定編號</string>
+    <string name="list_search_placeholder">輸入編號</string>
+    <string name="list_search_button">跳轉</string>
+    <string name="list_search_invalid">請輸入有效的編號</string>
+    <string name="list_search_not_found">找不到對應的怪獸</string>
+</resources>
